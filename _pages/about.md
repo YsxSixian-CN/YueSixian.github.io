@@ -10,8 +10,7 @@ redirect_from:
 研究兴趣及方向
 ======
 目前科研方向为多模态大模型与计算机视觉，师从西安交通大学软件学院柯炜教授。<br>
-个人科研主页：[https://ysxsixian-cn.github.io/YueSixian.github.io/](https://ysxsixian-cn.github.io/YueSixian.github.io/) 。<br>
-个人博客主页：[https://ysxsixian-cn.github.io/YueSixian.github.io/](https://ysxsixian-cn.github.io/YueSixian.github.io/) 
+个人科研主页：[https://ysxsixian-cn.github.io/YueSixian.github.io/](https://ysxsixian-cn.github.io/YueSixian.github.io/) <br>
 
 论文专著
 ======
