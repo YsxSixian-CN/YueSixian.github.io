@@ -9,7 +9,7 @@ redirect_from:
 
 研究兴趣及方向
 ======
-目前科研方向为开放域语义分割与计算机视觉，师从西安交通大学软件学院柯炜副教授。<br>
+目前科研方向为多模态大模型与计算机视觉，师从西安交通大学软件学院柯炜教授。<br>
 个人科研主页：[https://ysxsixian-cn.github.io/YueSixian.github.io/](https://ysxsixian-cn.github.io/YueSixian.github.io/) 。<br>
 个人博客主页：[https://ysxsixian-cn.github.io/YueSixian.github.io/](https://ysxsixian-cn.github.io/YueSixian.github.io/) 
 
@@ -23,5 +23,5 @@ redirect_from:
 
 联系方式
 ======
-邮箱：alex.yue915@gmail.com/ysx22@lzu.edu.cn<br>
-微信：ysx18301519593
+邮箱：alex.yue915@gmail.com/ysx@stu.xjtu.edu.cn<br>
+微信：alexyue915
